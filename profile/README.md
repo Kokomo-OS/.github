@@ -1,27 +1,32 @@
 # Kokomo OS
 
-Kokomo is an experimental KDE Plasma desktop edition of OpenIndiana. It aims to
-bring OpenIndiana's illumos kernel and IPS package management together with a
-Kokomo-branded Plasma desktop, Konsole, and Clark’s Package Store.
+Kokomo is an experimental KDE Plasma desktop edition of OpenIndiana, with its
+own theme, graphical installer and Clark’s Package Store for IPS packages.
 
-## Project status
+## Try the graphical preview
 
-Kokomo is in active development. The source and build repository is currently
-private, so the linked source and technical documents require organization
-access. The current downloadable QA image is an older build and does not include
-every current branding and package-store change. A new local test ISO reaches the text installer in BIOS, but its UEFI boot
-stalls at the OpenIndiana version banner; it has not passed a fresh installation
-and desktop acceptance run. See the [release checklist](https://github.com/Kokomo-OS/Kokomo-illumos-kde-plasma/blob/main/docs/DEFINITION_OF_DONE.md)
-before testing an image.
+[Download Kokomo RC6](https://valparaiso-os.tech/downloads/Kokomo-Plasma-graphical-20261205-rc6-amd64.iso)
+· [SHA-256 checksum](https://valparaiso-os.tech/downloads/Kokomo-Plasma-graphical-20261205-rc6-amd64.iso.sha256)
+· [Simple installation steps and known issues](https://valparaiso-os.tech/docs/#kokomo-qa)
 
-## Source and documentation
+The December 5, 2026 image includes the supplied Kokomo boot artwork and a
+graphical offline installer. Fresh BIOS and UEFI installations completed and
+booted from their installed disks. The standard Kokomo download link serves
+this same updated image. Use a disposable VM with a blank disk and Secure Boot off.
 
-- [Kokomo source and build recipes](https://github.com/Kokomo-OS/Kokomo-illumos-kde-plasma)
-- [Simple installation guide](https://github.com/Kokomo-OS/Kokomo-illumos-kde-plasma/blob/main/docs/install-kokomo.md)
-- [Build guide](https://github.com/Kokomo-OS/Kokomo-illumos-kde-plasma/blob/main/docs/build-and-install.md)
-- [Latest QA record](https://github.com/Kokomo-OS/Kokomo-illumos-kde-plasma/blob/main/docs/qa/last-test-2026-12-04.md)
+![Actual RC6 BIOS boot screen](https://valparaiso-os.tech/downloads/Kokomo-graphical-20261205-rc6-boot-bios.png)
 
-Kokomo is not a production or Secure Boot release. PIN login and TPM2-backed
-login are not included. Hardware support and the complete install workflow are
-still being tested. Do not rely on an older QA ISO as proof that current source
-changes are present.
+This is a preview, not a completed release. Clark’s can incorrectly report
+offline, its Thunderbird installation flow remains unverified, the system
+monitor may touch the calendar, and KWallet and password lock/unlock need
+acceptance testing. PIN login, TPM2, Secure Boot, physical hardware and
+accessibility are not qualified.
+
+## Build recipes and evidence
+
+- [Kokomo source repository](https://github.com/Kokomo-OS/Kokomo-illumos-kde-plasma)
+- [Current graphical installer instructions](https://github.com/Kokomo-OS/Kokomo-illumos-kde-plasma/blob/desktop/kokomo-graphical-installer/docs/install-kokomo.md)
+- [Fresh build and VM checks](https://github.com/Kokomo-OS/Kokomo-illumos-kde-plasma/blob/desktop/kokomo-graphical-installer/docs/qa/fresh-build-2026-12-05.md)
+
+The build repository is currently private; those source links require access.
+The ISO, checksum and installation page above are public.
