@@ -9,9 +9,9 @@ Kokomo-branded Plasma desktop, Konsole, and Clark’s Package Store.
 Kokomo is in active development. The source and build repository is currently
 private, so the linked source and technical documents require organization
 access. The current downloadable QA image is an older build and does not include
-every current branding and package-store change. A new local test ISO now boots
-the Kokomo loader in BIOS and UEFI, but only reaches kernel loading; it has not
-passed a fresh installation and desktop acceptance run. See the [release checklist](https://github.com/Kokomo-OS/Kokomo-illumos-kde-plasma/blob/main/docs/DEFINITION_OF_DONE.md)
+every current branding and package-store change. A new local test ISO reaches the text installer in BIOS, but its UEFI boot
+stalls at the OpenIndiana version banner; it has not passed a fresh installation
+and desktop acceptance run. See the [release checklist](https://github.com/Kokomo-OS/Kokomo-illumos-kde-plasma/blob/main/docs/DEFINITION_OF_DONE.md)
 before testing an image.
 
 ## Source and documentation
