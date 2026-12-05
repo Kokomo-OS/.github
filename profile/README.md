@@ -7,19 +7,17 @@ own theme, graphical installer and Clark’s Package Store for IPS packages.
 
 [Download Kokomo RC6](https://valparaiso-os.tech/downloads/Kokomo-Plasma-graphical-20261205-rc6-amd64.iso)
 · [SHA-256 checksum](https://valparaiso-os.tech/downloads/Kokomo-Plasma-graphical-20261205-rc6-amd64.iso.sha256)
-· [Simple installation steps and known issues](https://valparaiso-os.tech/docs/#kokomo-qa)
+· [Installation guide](https://valparaiso-os.tech/docs/#kokomo-qa)
 
-The December 5, 2026 image includes the supplied Kokomo boot artwork and a
-graphical offline installer. Fresh BIOS and UEFI installations completed and
-booted from their installed disks. The standard Kokomo download link serves
-this same updated image. Use a disposable VM with a blank disk and Secure Boot off.
+RC6 includes a graphical offline installer and Kokomo boot artwork for BIOS
+and UEFI.
 
 ![Actual RC6 BIOS boot screen](https://valparaiso-os.tech/downloads/Kokomo-graphical-20261205-rc6-boot-bios.png)
 
-RC6 includes the Kokomo desktop and widgets, Clark’s Package Store, Konsole
-with zsh and Fastfetch, KWallet’s service, and the applications shown below.
-Package installation through Clark’s needs a permissions repair that is not
-included in RC6. See the [installation notes and known issues](https://valparaiso-os.tech/docs/#kokomo-qa).
+The desktop includes Kokomo wallpapers, a Roman-numeral clock, calendar and
+system monitor. Clark’s Package Store browses OpenIndiana IPS packages.
+Konsole includes zsh and the colorful Kokomo Fastfetch logo. KWallet provides
+credential storage, alongside Dolphin, Kate, KCalc, Firefox and Thunderbird.
 
 ## Screenshots
 
@@ -79,11 +77,8 @@ Actual screenshots of features included in RC6.
 
 Kokomo logos and icons — Created By Tom Blanchard · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-## Build recipes and evidence
+## Source and documentation
 
 - [Kokomo source repository](https://github.com/Kokomo-OS/Kokomo-illumos-kde-plasma)
 - [Current graphical installer instructions](https://github.com/Kokomo-OS/Kokomo-illumos-kde-plasma/blob/desktop/kokomo-graphical-installer/docs/install-kokomo.md)
-- [Fresh build and VM checks](https://github.com/Kokomo-OS/Kokomo-illumos-kde-plasma/blob/desktop/kokomo-graphical-installer/docs/qa/fresh-build-2026-12-05.md)
-
-The build repository is currently private; those source links require access.
-The screenshots, ISO, checksum and installation page above are public.
+- [Build recipes](https://github.com/Kokomo-OS/Kokomo-illumos-kde-plasma/blob/desktop/kokomo-graphical-installer/docs/build-and-install.md)
