@@ -8,6 +8,7 @@ own theme, graphical installer and Clark’s Package Store for IPS packages.
 [Download Kokomo RC6](https://valparaiso-os.tech/downloads/Kokomo-Plasma-graphical-20261205-rc6-amd64.iso)
 · [SHA-256 checksum](https://valparaiso-os.tech/downloads/Kokomo-Plasma-graphical-20261205-rc6-amd64.iso.sha256)
 · [Installation guide](https://valparaiso-os.tech/docs/#kokomo-qa)
+· [Feedback and bug reports](https://github.com/Kokomo-OS/feedback)
 
 RC6 includes a graphical offline installer and Kokomo boot artwork for BIOS
 and UEFI.
