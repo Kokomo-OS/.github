@@ -81,5 +81,5 @@ Kokomo logos and icons — Created By Tom Blanchard · [CC BY 4.0](https://creat
 ## Source and documentation
 
 - [Kokomo source repository](https://github.com/Kokomo-OS/Kokomo-illumos-kde-plasma)
-- [Current graphical installer instructions](https://github.com/Kokomo-OS/Kokomo-illumos-kde-plasma/blob/desktop/kokomo-graphical-installer/docs/install-kokomo.md)
-- [Build recipes](https://github.com/Kokomo-OS/Kokomo-illumos-kde-plasma/blob/desktop/kokomo-graphical-installer/docs/build-and-install.md)
+- [Current graphical installer instructions](https://github.com/Kokomo-OS/Kokomo-illumos-kde-plasma/blob/main/docs/install-kokomo.md)
+- [Build recipes](https://github.com/Kokomo-OS/Kokomo-illumos-kde-plasma/blob/main/docs/build-and-install.md)
