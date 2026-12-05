@@ -6,10 +6,12 @@ Kokomo-branded Plasma desktop, Konsole, and Clark’s Package Store.
 
 ## Project status
 
-Kokomo is in active development. The current downloadable QA image is an older
-build and does not include every current branding and package-store change. The
-latest local preview has only had its BIOS loader menu checked; it has not passed
-a fresh installation and desktop acceptance run. See the [release checklist](https://github.com/Kokomo-OS/Kokomo-illumos-kde-plasma/blob/main/docs/DEFINITION_OF_DONE.md)
+Kokomo is in active development. The source and build repository is currently
+private, so the linked source and technical documents require organization
+access. The current downloadable QA image is an older build and does not include
+every current branding and package-store change. The latest local preview has
+only had its BIOS loader menu checked; it has not passed a fresh installation
+and desktop acceptance run. See the [release checklist](https://github.com/Kokomo-OS/Kokomo-illumos-kde-plasma/blob/main/docs/DEFINITION_OF_DONE.md)
 before testing an image.
 
 ## Source and documentation
