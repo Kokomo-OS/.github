@@ -13,6 +13,10 @@ The desktop includes Kokomo wallpapers, a Roman-numeral clock, calendar and
 system monitor. Konsole uses zsh and colorful Kokomo Fastfetch. KWallet provides
 credential storage, alongside Dolphin, Kate, KCalc and Firefox.
 
+**Wi-Fi compatibility:** Not all Wi-Fi adapters have working drivers. When
+installing on a physical computer, you may need a wired Ethernet connection for
+network access. The desktop installation itself can run offline from the image.
+
 ## Create a live USB
 
 1. Download the `.img` file and its checksum. Verify the SHA-256 value with
